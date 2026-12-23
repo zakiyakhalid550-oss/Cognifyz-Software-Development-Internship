@@ -1,2 +1,17 @@
-# Cognifyz-Software-Development-Internship
-Completed Python projects for Cognifyz Software Development Internship, including Guessing Game, Number Patterns, CRUD Task Management App, and Temperature Converter.
+# Cognifyz Software Development Internship
+
+This repository contains my completed projects for the Cognifyz Software Development Internship.
+
+## Completed Tasks
+
+1. Number Guessing Game
+2. Number Patterns
+3. CRUD Task Management App
+4. Temperature Converter
+
+## Technologies Used
+- Python
+- VS Code
+
+## Internship
+Cognifyz Technologies
